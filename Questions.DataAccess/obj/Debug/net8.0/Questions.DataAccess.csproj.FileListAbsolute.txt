@@ -1,0 +1,12 @@
+/Users/battonyai-feherlaszlo/egyetem/4. Félév/ASP.NET/Questions/Questions.DataAccess/bin/Debug/net8.0/Questions.DataAccess.deps.json
+/Users/battonyai-feherlaszlo/egyetem/4. Félév/ASP.NET/Questions/Questions.DataAccess/bin/Debug/net8.0/Questions.DataAccess.dll
+/Users/battonyai-feherlaszlo/egyetem/4. Félév/ASP.NET/Questions/Questions.DataAccess/bin/Debug/net8.0/Questions.DataAccess.pdb
+/Users/battonyai-feherlaszlo/egyetem/4. Félév/ASP.NET/Questions/Questions.DataAccess/obj/Debug/net8.0/Questions.DataAccess.csproj.AssemblyReference.cache
+/Users/battonyai-feherlaszlo/egyetem/4. Félév/ASP.NET/Questions/Questions.DataAccess/obj/Debug/net8.0/Questions.DataAccess.GeneratedMSBuildEditorConfig.editorconfig
+/Users/battonyai-feherlaszlo/egyetem/4. Félév/ASP.NET/Questions/Questions.DataAccess/obj/Debug/net8.0/Questions.DataAccess.AssemblyInfoInputs.cache
+/Users/battonyai-feherlaszlo/egyetem/4. Félév/ASP.NET/Questions/Questions.DataAccess/obj/Debug/net8.0/Questions.DataAccess.AssemblyInfo.cs
+/Users/battonyai-feherlaszlo/egyetem/4. Félév/ASP.NET/Questions/Questions.DataAccess/obj/Debug/net8.0/Questions.DataAccess.csproj.CoreCompileInputs.cache
+/Users/battonyai-feherlaszlo/egyetem/4. Félév/ASP.NET/Questions/Questions.DataAccess/obj/Debug/net8.0/Questions.DataAccess.dll
+/Users/battonyai-feherlaszlo/egyetem/4. Félév/ASP.NET/Questions/Questions.DataAccess/obj/Debug/net8.0/refint/Questions.DataAccess.dll
+/Users/battonyai-feherlaszlo/egyetem/4. Félév/ASP.NET/Questions/Questions.DataAccess/obj/Debug/net8.0/Questions.DataAccess.pdb
+/Users/battonyai-feherlaszlo/egyetem/4. Félév/ASP.NET/Questions/Questions.DataAccess/obj/Debug/net8.0/ref/Questions.DataAccess.dll

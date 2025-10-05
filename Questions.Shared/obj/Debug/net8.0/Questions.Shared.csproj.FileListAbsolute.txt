@@ -1,0 +1,15 @@
+/Users/battonyai-feherlaszlo/egyetem/4. Félév/ASP.NET/Questions/Questions.Shared/bin/Debug/net8.0/Questions.Shared.deps.json
+/Users/battonyai-feherlaszlo/egyetem/4. Félév/ASP.NET/Questions/Questions.Shared/bin/Debug/net8.0/Questions.Shared.dll
+/Users/battonyai-feherlaszlo/egyetem/4. Félév/ASP.NET/Questions/Questions.Shared/bin/Debug/net8.0/Questions.Shared.pdb
+/Users/battonyai-feherlaszlo/egyetem/4. Félév/ASP.NET/Questions/Questions.Shared/bin/Debug/net8.0/Questions.DataAccess.dll
+/Users/battonyai-feherlaszlo/egyetem/4. Félév/ASP.NET/Questions/Questions.Shared/bin/Debug/net8.0/Questions.DataAccess.pdb
+/Users/battonyai-feherlaszlo/egyetem/4. Félév/ASP.NET/Questions/Questions.Shared/obj/Debug/net8.0/Questions.Shared.csproj.AssemblyReference.cache
+/Users/battonyai-feherlaszlo/egyetem/4. Félév/ASP.NET/Questions/Questions.Shared/obj/Debug/net8.0/Questions.Shared.GeneratedMSBuildEditorConfig.editorconfig
+/Users/battonyai-feherlaszlo/egyetem/4. Félév/ASP.NET/Questions/Questions.Shared/obj/Debug/net8.0/Questions.Shared.AssemblyInfoInputs.cache
+/Users/battonyai-feherlaszlo/egyetem/4. Félév/ASP.NET/Questions/Questions.Shared/obj/Debug/net8.0/Questions.Shared.AssemblyInfo.cs
+/Users/battonyai-feherlaszlo/egyetem/4. Félév/ASP.NET/Questions/Questions.Shared/obj/Debug/net8.0/Questions.Shared.csproj.CoreCompileInputs.cache
+/Users/battonyai-feherlaszlo/egyetem/4. Félév/ASP.NET/Questions/Questions.Shared/obj/Debug/net8.0/Question.1B11823A.Up2Date
+/Users/battonyai-feherlaszlo/egyetem/4. Félév/ASP.NET/Questions/Questions.Shared/obj/Debug/net8.0/Questions.Shared.dll
+/Users/battonyai-feherlaszlo/egyetem/4. Félév/ASP.NET/Questions/Questions.Shared/obj/Debug/net8.0/refint/Questions.Shared.dll
+/Users/battonyai-feherlaszlo/egyetem/4. Félév/ASP.NET/Questions/Questions.Shared/obj/Debug/net8.0/Questions.Shared.pdb
+/Users/battonyai-feherlaszlo/egyetem/4. Félév/ASP.NET/Questions/Questions.Shared/obj/Debug/net8.0/ref/Questions.Shared.dll

@@ -1,0 +1,7 @@
+﻿<wpf:ResourceDictionary xml:space="preserve" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml" xmlns:s="clr-namespace:System;assembly=mscorlib" xmlns:ss="urn:shemas-jetbrains-com:settings-storage-xaml" xmlns:wpf="http://schemas.microsoft.com/winfx/2006/xaml/presentation">
+	<s:String x:Key="/Default/Environment/UnitTesting/UnitTestSessionStore/Sessions/=08905246_002D4a1d_002D4abc_002D8775_002D5b4bb4f4ad0a/@EntryIndexedValue">&lt;SessionState ContinuousTestingMode="0" IsActive="True" Name="RegisterUser_WithUnusedEmail_Success #2" xmlns="urn:schemas-jetbrains-com:jetbrains-ut-session"&gt;
+  &lt;Project Location="/Users/battonyai-feherlaszlo/egyetem/4. Félév/ASP.NET/Questions/Questions.Tests" Presentation="&amp;lt;Questions.Tests&amp;gt;" /&gt;
+&lt;/SessionState&gt;</s:String>
+	<s:String x:Key="/Default/Environment/UnitTesting/UnitTestSessionStore/Sessions/=1805c742_002Db534_002D4f7c_002D9c68_002Ddb3a5432b91c/@EntryIndexedValue">&lt;SessionState ContinuousTestingMode="0" Name="RegisterUser_WithUnusedEmail_Success" xmlns="urn:schemas-jetbrains-com:jetbrains-ut-session"&gt;
+  &lt;Project Location="/Users/battonyai-feherlaszlo/egyetem/4. Félév/ASP.NET/Questions/Questions.Tests" Presentation="&amp;lt;Questions.Tests&amp;gt;" /&gt;
+&lt;/SessionState&gt;</s:String></wpf:ResourceDictionary>

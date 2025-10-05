@@ -1,0 +1,471 @@
+{
+  "format": 1,
+  "restore": {
+    "/Users/battonyai-feherlaszlo/egyetem/4. Félév/ASP.NET/Questions/Questions.Tests/Questions.Tests.csproj": {}
+  },
+  "projects": {
+    "/Users/battonyai-feherlaszlo/egyetem/4. Félév/ASP.NET/Questions/Questions.Blazor/Questions.Blazor.csproj": {
+      "version": "1.0.0",
+      "restore": {
+        "projectUniqueName": "/Users/battonyai-feherlaszlo/egyetem/4. Félév/ASP.NET/Questions/Questions.Blazor/Questions.Blazor.csproj",
+        "projectName": "Questions.Blazor",
+        "projectPath": "/Users/battonyai-feherlaszlo/egyetem/4. Félév/ASP.NET/Questions/Questions.Blazor/Questions.Blazor.csproj",
+        "packagesPath": "/Users/battonyai-feherlaszlo/.nuget/packages/",
+        "outputPath": "/Users/battonyai-feherlaszlo/egyetem/4. Félév/ASP.NET/Questions/Questions.Blazor/obj/",
+        "projectStyle": "PackageReference",
+        "configFilePaths": [
+          "/Users/battonyai-feherlaszlo/.nuget/NuGet/NuGet.Config"
+        ],
+        "originalTargetFrameworks": [
+          "net8.0"
+        ],
+        "sources": {
+          "https://api.nuget.org/v3/index.json": {}
+        },
+        "frameworks": {
+          "net8.0": {
+            "targetAlias": "net8.0",
+            "projectReferences": {}
+          }
+        },
+        "warningProperties": {
+          "warnAsError": [
+            "NU1605"
+          ]
+        },
+        "restoreAuditProperties": {
+          "enableAudit": "true",
+          "auditLevel": "low",
+          "auditMode": "direct"
+        }
+      },
+      "frameworks": {
+        "net8.0": {
+          "targetAlias": "net8.0",
+          "dependencies": {
+            "Blazored.LocalStorage": {
+              "target": "Package",
+              "version": "[4.5.0, )"
+            },
+            "ELTE.FI.SARuleSet": {
+              "include": "Runtime, Build, Native, ContentFiles, Analyzers, BuildTransitive",
+              "suppressParent": "All",
+              "target": "Package",
+              "version": "[3.1.0, )"
+            },
+            "Microsoft.AspNetCore.Components.WebAssembly": {
+              "target": "Package",
+              "version": "[8.0.2, )"
+            },
+            "Microsoft.AspNetCore.Components.WebAssembly.DevServer": {
+              "suppressParent": "All",
+              "target": "Package",
+              "version": "[8.0.2, )"
+            },
+            "Microsoft.NET.ILLink.Tasks": {
+              "suppressParent": "All",
+              "target": "Package",
+              "version": "[8.0.2, )",
+              "autoReferenced": true
+            },
+            "Microsoft.NET.Sdk.WebAssembly.Pack": {
+              "suppressParent": "All",
+              "target": "Package",
+              "version": "[8.0.2, )",
+              "autoReferenced": true
+            }
+          },
+          "imports": [
+            "net461",
+            "net462",
+            "net47",
+            "net471",
+            "net472",
+            "net48",
+            "net481"
+          ],
+          "assetTargetFallback": true,
+          "warn": true,
+          "downloadDependencies": [
+            {
+              "name": "Microsoft.NETCore.App.Runtime.Mono.browser-wasm",
+              "version": "[8.0.2, 8.0.2]"
+            }
+          ],
+          "frameworkReferences": {
+            "Microsoft.NETCore.App": {
+              "privateAssets": "all"
+            }
+          },
+          "runtimeIdentifierGraphPath": "/usr/local/share/dotnet/sdk/8.0.201/PortableRuntimeIdentifierGraph.json"
+        }
+      },
+      "runtimes": {
+        "browser-wasm": {
+          "#import": []
+        }
+      }
+    },
+    "/Users/battonyai-feherlaszlo/egyetem/4. Félév/ASP.NET/Questions/Questions.DataAccess/Questions.DataAccess.csproj": {
+      "version": "1.0.0",
+      "restore": {
+        "projectUniqueName": "/Users/battonyai-feherlaszlo/egyetem/4. Félév/ASP.NET/Questions/Questions.DataAccess/Questions.DataAccess.csproj",
+        "projectName": "Questions.DataAccess",
+        "projectPath": "/Users/battonyai-feherlaszlo/egyetem/4. Félév/ASP.NET/Questions/Questions.DataAccess/Questions.DataAccess.csproj",
+        "packagesPath": "/Users/battonyai-feherlaszlo/.nuget/packages/",
+        "outputPath": "/Users/battonyai-feherlaszlo/egyetem/4. Félév/ASP.NET/Questions/Questions.DataAccess/obj/",
+        "projectStyle": "PackageReference",
+        "configFilePaths": [
+          "/Users/battonyai-feherlaszlo/.nuget/NuGet/NuGet.Config"
+        ],
+        "originalTargetFrameworks": [
+          "net8.0"
+        ],
+        "sources": {
+          "https://api.nuget.org/v3/index.json": {}
+        },
+        "frameworks": {
+          "net8.0": {
+            "targetAlias": "net8.0",
+            "projectReferences": {}
+          }
+        },
+        "warningProperties": {
+          "warnAsError": [
+            "NU1605"
+          ]
+        },
+        "restoreAuditProperties": {
+          "enableAudit": "true",
+          "auditLevel": "low",
+          "auditMode": "direct"
+        }
+      },
+      "frameworks": {
+        "net8.0": {
+          "targetAlias": "net8.0",
+          "dependencies": {
+            "ELTE.FI.SARuleSet": {
+              "include": "Runtime, Build, Native, ContentFiles, Analyzers, BuildTransitive",
+              "suppressParent": "All",
+              "target": "Package",
+              "version": "[3.1.0, )"
+            },
+            "Microsoft.AspNetCore.Http.Abstractions": {
+              "target": "Package",
+              "version": "[2.3.0, )"
+            },
+            "Microsoft.AspNetCore.Identity.EntityFrameworkCore": {
+              "target": "Package",
+              "version": "[8.0.13, )"
+            },
+            "Microsoft.AspNetCore.Identity.UI": {
+              "target": "Package",
+              "version": "[8.0.13, )"
+            },
+            "Microsoft.EntityFrameworkCore": {
+              "target": "Package",
+              "version": "[8.0.13, )"
+            },
+            "Microsoft.EntityFrameworkCore.Proxies": {
+              "target": "Package",
+              "version": "[8.0.13, )"
+            },
+            "Microsoft.EntityFrameworkCore.Sqlite": {
+              "target": "Package",
+              "version": "[8.0.13, )"
+            }
+          },
+          "imports": [
+            "net461",
+            "net462",
+            "net47",
+            "net471",
+            "net472",
+            "net48",
+            "net481"
+          ],
+          "assetTargetFallback": true,
+          "warn": true,
+          "frameworkReferences": {
+            "Microsoft.NETCore.App": {
+              "privateAssets": "all"
+            }
+          },
+          "runtimeIdentifierGraphPath": "/usr/local/share/dotnet/sdk/8.0.201/PortableRuntimeIdentifierGraph.json"
+        }
+      }
+    },
+    "/Users/battonyai-feherlaszlo/egyetem/4. Félév/ASP.NET/Questions/Questions.Shared/Questions.Shared.csproj": {
+      "version": "1.0.0",
+      "restore": {
+        "projectUniqueName": "/Users/battonyai-feherlaszlo/egyetem/4. Félév/ASP.NET/Questions/Questions.Shared/Questions.Shared.csproj",
+        "projectName": "Questions.Shared",
+        "projectPath": "/Users/battonyai-feherlaszlo/egyetem/4. Félév/ASP.NET/Questions/Questions.Shared/Questions.Shared.csproj",
+        "packagesPath": "/Users/battonyai-feherlaszlo/.nuget/packages/",
+        "outputPath": "/Users/battonyai-feherlaszlo/egyetem/4. Félév/ASP.NET/Questions/Questions.Shared/obj/",
+        "projectStyle": "PackageReference",
+        "configFilePaths": [
+          "/Users/battonyai-feherlaszlo/.nuget/NuGet/NuGet.Config"
+        ],
+        "originalTargetFrameworks": [
+          "net8.0"
+        ],
+        "sources": {
+          "https://api.nuget.org/v3/index.json": {}
+        },
+        "frameworks": {
+          "net8.0": {
+            "targetAlias": "net8.0",
+            "projectReferences": {
+              "/Users/battonyai-feherlaszlo/egyetem/4. Félév/ASP.NET/Questions/Questions.DataAccess/Questions.DataAccess.csproj": {
+                "projectPath": "/Users/battonyai-feherlaszlo/egyetem/4. Félév/ASP.NET/Questions/Questions.DataAccess/Questions.DataAccess.csproj"
+              }
+            }
+          }
+        },
+        "warningProperties": {
+          "warnAsError": [
+            "NU1605"
+          ]
+        },
+        "restoreAuditProperties": {
+          "enableAudit": "true",
+          "auditLevel": "low",
+          "auditMode": "direct"
+        }
+      },
+      "frameworks": {
+        "net8.0": {
+          "targetAlias": "net8.0",
+          "dependencies": {
+            "ELTE.FI.SARuleSet": {
+              "include": "Runtime, Build, Native, ContentFiles, Analyzers, BuildTransitive",
+              "suppressParent": "All",
+              "target": "Package",
+              "version": "[3.1.0, )"
+            }
+          },
+          "imports": [
+            "net461",
+            "net462",
+            "net47",
+            "net471",
+            "net472",
+            "net48",
+            "net481"
+          ],
+          "assetTargetFallback": true,
+          "warn": true,
+          "frameworkReferences": {
+            "Microsoft.NETCore.App": {
+              "privateAssets": "all"
+            }
+          },
+          "runtimeIdentifierGraphPath": "/usr/local/share/dotnet/sdk/8.0.201/PortableRuntimeIdentifierGraph.json"
+        }
+      }
+    },
+    "/Users/battonyai-feherlaszlo/egyetem/4. Félév/ASP.NET/Questions/Questions.Tests/Questions.Tests.csproj": {
+      "version": "1.0.0",
+      "restore": {
+        "projectUniqueName": "/Users/battonyai-feherlaszlo/egyetem/4. Félév/ASP.NET/Questions/Questions.Tests/Questions.Tests.csproj",
+        "projectName": "Questions.Tests",
+        "projectPath": "/Users/battonyai-feherlaszlo/egyetem/4. Félév/ASP.NET/Questions/Questions.Tests/Questions.Tests.csproj",
+        "packagesPath": "/Users/battonyai-feherlaszlo/.nuget/packages/",
+        "outputPath": "/Users/battonyai-feherlaszlo/egyetem/4. Félév/ASP.NET/Questions/Questions.Tests/obj/",
+        "projectStyle": "PackageReference",
+        "configFilePaths": [
+          "/Users/battonyai-feherlaszlo/.nuget/NuGet/NuGet.Config"
+        ],
+        "originalTargetFrameworks": [
+          "net8.0"
+        ],
+        "sources": {
+          "https://api.nuget.org/v3/index.json": {}
+        },
+        "frameworks": {
+          "net8.0": {
+            "targetAlias": "net8.0",
+            "projectReferences": {
+              "/Users/battonyai-feherlaszlo/egyetem/4. Félév/ASP.NET/Questions/Questions.Blazor/Questions.Blazor.csproj": {
+                "projectPath": "/Users/battonyai-feherlaszlo/egyetem/4. Félév/ASP.NET/Questions/Questions.Blazor/Questions.Blazor.csproj"
+              },
+              "/Users/battonyai-feherlaszlo/egyetem/4. Félév/ASP.NET/Questions/Questions.DataAccess/Questions.DataAccess.csproj": {
+                "projectPath": "/Users/battonyai-feherlaszlo/egyetem/4. Félév/ASP.NET/Questions/Questions.DataAccess/Questions.DataAccess.csproj"
+              },
+              "/Users/battonyai-feherlaszlo/egyetem/4. Félév/ASP.NET/Questions/Questions.Shared/Questions.Shared.csproj": {
+                "projectPath": "/Users/battonyai-feherlaszlo/egyetem/4. Félév/ASP.NET/Questions/Questions.Shared/Questions.Shared.csproj"
+              },
+              "/Users/battonyai-feherlaszlo/egyetem/4. Félév/ASP.NET/Questions/Questions.WebAPI/Questions.WebAPI.csproj": {
+                "projectPath": "/Users/battonyai-feherlaszlo/egyetem/4. Félév/ASP.NET/Questions/Questions.WebAPI/Questions.WebAPI.csproj"
+              }
+            }
+          }
+        },
+        "warningProperties": {
+          "warnAsError": [
+            "NU1605"
+          ]
+        },
+        "restoreAuditProperties": {
+          "enableAudit": "true",
+          "auditLevel": "low",
+          "auditMode": "direct"
+        }
+      },
+      "frameworks": {
+        "net8.0": {
+          "targetAlias": "net8.0",
+          "dependencies": {
+            "ELTE.FI.SARuleSet": {
+              "include": "Runtime, Build, Native, ContentFiles, Analyzers, BuildTransitive",
+              "suppressParent": "All",
+              "target": "Package",
+              "version": "[3.1.0, )"
+            },
+            "Microsoft.AspNetCore.Mvc.Testing": {
+              "target": "Package",
+              "version": "[8.0.13, )"
+            },
+            "Microsoft.EntityFrameworkCore.InMemory": {
+              "target": "Package",
+              "version": "[8.0.13, )"
+            },
+            "Microsoft.NET.Test.Sdk": {
+              "target": "Package",
+              "version": "[17.13.0, )"
+            },
+            "Moq": {
+              "target": "Package",
+              "version": "[4.20.72, )"
+            },
+            "bunit.web": {
+              "target": "Package",
+              "version": "[1.39.5, )"
+            },
+            "xunit": {
+              "target": "Package",
+              "version": "[2.4.2, )"
+            },
+            "xunit.runner.visualstudio": {
+              "target": "Package",
+              "version": "[2.4.5, )"
+            }
+          },
+          "imports": [
+            "net461",
+            "net462",
+            "net47",
+            "net471",
+            "net472",
+            "net48",
+            "net481"
+          ],
+          "assetTargetFallback": true,
+          "warn": true,
+          "frameworkReferences": {
+            "Microsoft.NETCore.App": {
+              "privateAssets": "all"
+            }
+          },
+          "runtimeIdentifierGraphPath": "/usr/local/share/dotnet/sdk/8.0.201/PortableRuntimeIdentifierGraph.json"
+        }
+      }
+    },
+    "/Users/battonyai-feherlaszlo/egyetem/4. Félév/ASP.NET/Questions/Questions.WebAPI/Questions.WebAPI.csproj": {
+      "version": "1.0.0",
+      "restore": {
+        "projectUniqueName": "/Users/battonyai-feherlaszlo/egyetem/4. Félév/ASP.NET/Questions/Questions.WebAPI/Questions.WebAPI.csproj",
+        "projectName": "Questions.WebAPI",
+        "projectPath": "/Users/battonyai-feherlaszlo/egyetem/4. Félév/ASP.NET/Questions/Questions.WebAPI/Questions.WebAPI.csproj",
+        "packagesPath": "/Users/battonyai-feherlaszlo/.nuget/packages/",
+        "outputPath": "/Users/battonyai-feherlaszlo/egyetem/4. Félév/ASP.NET/Questions/Questions.WebAPI/obj/",
+        "projectStyle": "PackageReference",
+        "configFilePaths": [
+          "/Users/battonyai-feherlaszlo/.nuget/NuGet/NuGet.Config"
+        ],
+        "originalTargetFrameworks": [
+          "net8.0"
+        ],
+        "sources": {
+          "https://api.nuget.org/v3/index.json": {}
+        },
+        "frameworks": {
+          "net8.0": {
+            "targetAlias": "net8.0",
+            "projectReferences": {
+              "/Users/battonyai-feherlaszlo/egyetem/4. Félév/ASP.NET/Questions/Questions.DataAccess/Questions.DataAccess.csproj": {
+                "projectPath": "/Users/battonyai-feherlaszlo/egyetem/4. Félév/ASP.NET/Questions/Questions.DataAccess/Questions.DataAccess.csproj"
+              },
+              "/Users/battonyai-feherlaszlo/egyetem/4. Félév/ASP.NET/Questions/Questions.Shared/Questions.Shared.csproj": {
+                "projectPath": "/Users/battonyai-feherlaszlo/egyetem/4. Félév/ASP.NET/Questions/Questions.Shared/Questions.Shared.csproj"
+              }
+            }
+          }
+        },
+        "warningProperties": {
+          "warnAsError": [
+            "NU1605"
+          ]
+        },
+        "restoreAuditProperties": {
+          "enableAudit": "true",
+          "auditLevel": "low",
+          "auditMode": "direct"
+        }
+      },
+      "frameworks": {
+        "net8.0": {
+          "targetAlias": "net8.0",
+          "dependencies": {
+            "AutoMapper": {
+              "target": "Package",
+              "version": "[13.0.1, )"
+            },
+            "ELTE.FI.SARuleSet": {
+              "include": "Runtime, Build, Native, ContentFiles, Analyzers, BuildTransitive",
+              "suppressParent": "All",
+              "target": "Package",
+              "version": "[3.1.0, )"
+            },
+            "Microsoft.AspNetCore.OpenApi": {
+              "target": "Package",
+              "version": "[8.0.2, )"
+            },
+            "Microsoft.EntityFrameworkCore.Design": {
+              "include": "Runtime, Build, Native, ContentFiles, Analyzers, BuildTransitive",
+              "suppressParent": "All",
+              "target": "Package",
+              "version": "[8.0.13, )"
+            },
+            "Swashbuckle.AspNetCore": {
+              "target": "Package",
+              "version": "[6.4.0, )"
+            }
+          },
+          "imports": [
+            "net461",
+            "net462",
+            "net47",
+            "net471",
+            "net472",
+            "net48",
+            "net481"
+          ],
+          "assetTargetFallback": true,
+          "warn": true,
+          "frameworkReferences": {
+            "Microsoft.AspNetCore.App": {
+              "privateAssets": "none"
+            },
+            "Microsoft.NETCore.App": {
+              "privateAssets": "all"
+            }
+          },
+          "runtimeIdentifierGraphPath": "/usr/local/share/dotnet/sdk/8.0.201/PortableRuntimeIdentifierGraph.json"
+        }
+      }
+    }
+  }
+}
