@@ -1,0 +1,103 @@
+@page "/my_questions"
+
+@using Blazored.LocalStorage
+@using Questions.Blazor.DTOs
+@using Questions.Blazor.Services
+
+@inject NavigationManager _navigation
+@inject ILocalStorageService _localStorage
+@inject IAdminsService _adminsService
+
+<h3 class="page-title">Az Ön kérdései</h3>
+
+@if (questions != null && questions.Any())
+{
+    <div class="question-list">
+        @foreach (var question in questions)
+        {
+            <button class="question-card" @onclick="() => buttonClicked(question.Id)">
+                <p class="question-content">@question.Text</p>
+                <p class="question-date">Kérdés dátuma: @question.StartDate.ToShortDateString()</p>
+            </button>
+        }
+    </div>
+}
+else
+{
+    <p class="no-questions">Nincsenek kérdések.</p>
+}
+
+@code {
+
+    private void buttonClicked(int Id)
+    {
+        _navigation.NavigateTo($"/QuestionDetails/{Id}");
+    }
+    
+    private List<QuestionResponseDto>? questions;
+    private string? userId = String.Empty;
+
+    protected async override Task OnInitializedAsync()
+    {
+        userId = await _localStorage.GetItemAsync<string>("userId");
+        //Console.WriteLine(userId);
+        if (userId is null) return;
+        var temp = await _adminsService.GetMyQuestions(userId);
+        if (temp is null) return;
+        questions = temp!;
+    }
+}
+
+<style>
+    /* Alap stílusok a laphoz */
+    .page-title {
+        font-size: 24px;
+        font-weight: bold;
+        text-align: center;
+        margin-top: 20px;
+        color: #333;
+    }
+
+    .question-list {
+        display: flex;
+        flex-direction: column;
+        gap: 20px;
+        padding: 20px;
+        margin-top: 30px;
+        align-items: center;
+    }
+
+    .question-card {
+        background-color: #f9f9f9;
+        border: 1px solid #ddd;
+        border-radius: 12px;
+        padding: 15px;
+        box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+        transition: transform 0.3s ease, box-shadow 0.3s ease;
+        max-width: 600px;
+        width: 100%;
+        margin-bottom: 10px;
+    }
+
+    .question-card:hover {
+        /*transform: translateY(-5px); */ 
+        box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+    }
+
+    .question-content {
+        font-size: 16px;
+        color: #555;
+        margin-bottom: 10px;
+    }
+
+    .question-date {
+        font-size: 14px;
+        color: #888;
+    }
+
+    .no-questions {
+        text-align: center;
+        font-size: 18px;
+        color: #777;
+    }
+</style>

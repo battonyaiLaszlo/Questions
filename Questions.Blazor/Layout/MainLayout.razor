@@ -1,0 +1,45 @@
+﻿@using Blazored.LocalStorage
+@using Questions.Blazor.Services
+@inherits LayoutComponentBase
+@inject IUsersService UsersService
+@inject NavigationManager Navigation
+@inject ILocalStorageService LocalStorage
+<div class="page">
+    <div class="top-nav">
+        <button class="nav-button" @onclick="navigateToMyQuestions">Kérdéseim</button>
+        <button class="nav-button" @onclick="navigateToNewQuestion">Új kérdés</button>
+        <button class="nav-button" @onclick="logoutAsync">Kijelentkezés</button>
+    </div>
+
+    <main>
+        <article class="content px-4">
+            @Body
+        </article>
+    </main>
+</div>
+
+
+@code {
+
+    private void navigateToMyQuestions()
+    {
+        Navigation.NavigateTo("/my_questions");
+    }
+
+    private void navigateToNewQuestion()
+    {
+        Navigation.NavigateTo("/NewQuestion");
+    }
+
+    private async void logoutAsync()
+    {
+        var userId = await LocalStorage.GetItemAsync<string>("userId");
+        //Console.WriteLine("userId: " + userId);
+        if (userId != null)
+        {
+            await UsersService.LogoutAsync(userId);
+            Navigation.NavigateTo("/Login");
+        }
+    }
+
+}

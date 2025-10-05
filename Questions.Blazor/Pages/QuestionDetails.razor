@@ -1,0 +1,91 @@
+@page "/QuestionDetails/{QuestionId:int}"
+@using Blazored.LocalStorage
+@using Questions.Blazor.DTOs
+@using Questions.Blazor.Services
+@inject IAdminsService AdminsService
+@inject ILocalStorageService LocalStroage
+
+<style>
+    .answer-cards {
+        display: flex;
+        flex-direction: column;
+        gap: 1rem;
+    }
+    .answer-card {
+        border: 1px solid #ccc;
+        border-radius: 6px;
+        padding: 1rem;
+        background-color: #f9f9f9;
+        box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+    }
+</style>
+
+
+@if (question != null)
+{
+    <div class="question-details">
+        <p><strong>Kérdés:</strong> @question.Text</p>
+        <p><strong>Kezdő dátum:</strong> @question.StartDate.ToShortDateString()</p>
+        <p><strong>Befejező dátum:</strong> @question.EndDate.ToShortDateString()</p>
+    </div>
+
+    <h4>Válaszok:</h4>
+    @if (answers != null && answers.Any())
+    {
+        <div class="answer-cards">
+            @foreach (var answer in answers)
+            {
+                <div class="answer-card">
+                    <p>@answer.Text</p>
+                </div>
+            }
+        </div>
+    }
+    else
+    {
+        <p>Még nincs válasz.</p>
+    }
+
+    <h4>Válaszadók:</h4>
+    @if (emails != null && emails.Any())
+    {
+        <ul>
+            @foreach (var email in emails)
+            {
+                <li>@email</li>
+            }
+        </ul>
+    }
+    else
+    {
+        <p>Még nem érkezett válasz.</p>
+    }
+}
+else
+{
+    <p>Betöltés...</p>
+}
+
+@code {
+    [Parameter]
+    public int QuestionId { get; set; }
+
+    public QuestionDetailsResponseDto? response;
+    public List<string>? emails;
+    public List<AnswerResponseDto>? answers;
+    public QuestionResponseDto? question;
+    public string? userId;
+    
+    protected async override Task OnInitializedAsync()
+    {
+        userId = await LocalStroage.GetItemAsync<string>("userId");
+        if (userId is null) return;
+        response = await AdminsService.GetQuestionDetails(QuestionId, userId);
+        if (response != null)
+        {
+            emails = response.Emails;
+            answers = response.Answers;
+            question = response.Question;
+        }
+    }
+}

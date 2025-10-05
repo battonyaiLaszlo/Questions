@@ -1,0 +1,71 @@
+is_global = true
+build_property.EnableAotAnalyzer = 
+build_property.EnableSingleFileAnalyzer = 
+build_property.EnableTrimAnalyzer = false
+build_property.IncludeAllContentForSelfExtract = 
+build_property.TargetFramework = net8.0
+build_property.TargetFramework = net8.0
+build_property.TargetPlatformMinVersion = 
+build_property.TargetPlatformMinVersion = 
+build_property.UsingMicrosoftNETSdkWeb = 
+build_property.UsingMicrosoftNETSdkWeb = 
+build_property.ProjectTypeGuids = 
+build_property.ProjectTypeGuids = 
+build_property.InvariantGlobalization = false
+build_property.InvariantGlobalization = false
+build_property.PlatformNeutralAssembly = 
+build_property.PlatformNeutralAssembly = 
+build_property.EnforceExtendedAnalyzerRules = 
+build_property.EnforceExtendedAnalyzerRules = 
+build_property._SupportedPlatformList = browser
+build_property._SupportedPlatformList = browser
+build_property.RootNamespace = Questions.Blazor
+build_property.RootNamespace = Questions.Blazor
+build_property.ProjectDir = /Users/battonyai-feherlaszlo/egyetem/4. Félév/ASP.NET/Questions/Questions.Blazor/
+build_property.EnableComHosting = 
+build_property.EnableGeneratedComInterfaceComImportInterop = false
+build_property.RazorLangVersion = 8.0
+build_property.SupportLocalizedComponentNames = 
+build_property.GenerateRazorMetadataSourceChecksumAttributes = 
+build_property.MSBuildProjectDirectory = /Users/battonyai-feherlaszlo/egyetem/4. Félév/ASP.NET/Questions/Questions.Blazor
+build_property._RazorSourceGeneratorDebug = 
+
+[/Users/battonyai-feherlaszlo/.nuget/packages/elte.fi.saruleset/3.1.0/files/BannedSymbols.txt]
+build_metadata.AdditionalFiles.TargetPath = 
+build_metadata.AdditionalFiles.CssScope = 
+
+[/Users/battonyai-feherlaszlo/egyetem/4. Félév/ASP.NET/Questions/Questions.Blazor/App.razor]
+build_metadata.AdditionalFiles.TargetPath = QXBwLnJhem9y
+build_metadata.AdditionalFiles.CssScope = 
+
+[/Users/battonyai-feherlaszlo/egyetem/4. Félév/ASP.NET/Questions/Questions.Blazor/Layout/EmptyLayout.razor]
+build_metadata.AdditionalFiles.TargetPath = TGF5b3V0L0VtcHR5TGF5b3V0LnJhem9y
+build_metadata.AdditionalFiles.CssScope = 
+
+[/Users/battonyai-feherlaszlo/egyetem/4. Félév/ASP.NET/Questions/Questions.Blazor/Pages/Home.razor]
+build_metadata.AdditionalFiles.TargetPath = UGFnZXMvSG9tZS5yYXpvcg==
+build_metadata.AdditionalFiles.CssScope = 
+
+[/Users/battonyai-feherlaszlo/egyetem/4. Félév/ASP.NET/Questions/Questions.Blazor/Pages/Login.razor]
+build_metadata.AdditionalFiles.TargetPath = UGFnZXMvTG9naW4ucmF6b3I=
+build_metadata.AdditionalFiles.CssScope = 
+
+[/Users/battonyai-feherlaszlo/egyetem/4. Félév/ASP.NET/Questions/Questions.Blazor/Pages/MyQuestions.razor]
+build_metadata.AdditionalFiles.TargetPath = UGFnZXMvTXlRdWVzdGlvbnMucmF6b3I=
+build_metadata.AdditionalFiles.CssScope = 
+
+[/Users/battonyai-feherlaszlo/egyetem/4. Félév/ASP.NET/Questions/Questions.Blazor/Pages/NewQuestion.razor]
+build_metadata.AdditionalFiles.TargetPath = UGFnZXMvTmV3UXVlc3Rpb24ucmF6b3I=
+build_metadata.AdditionalFiles.CssScope = 
+
+[/Users/battonyai-feherlaszlo/egyetem/4. Félév/ASP.NET/Questions/Questions.Blazor/Pages/QuestionDetails.razor]
+build_metadata.AdditionalFiles.TargetPath = UGFnZXMvUXVlc3Rpb25EZXRhaWxzLnJhem9y
+build_metadata.AdditionalFiles.CssScope = 
+
+[/Users/battonyai-feherlaszlo/egyetem/4. Félév/ASP.NET/Questions/Questions.Blazor/_Imports.razor]
+build_metadata.AdditionalFiles.TargetPath = X0ltcG9ydHMucmF6b3I=
+build_metadata.AdditionalFiles.CssScope = 
+
+[/Users/battonyai-feherlaszlo/egyetem/4. Félév/ASP.NET/Questions/Questions.Blazor/Layout/MainLayout.razor]
+build_metadata.AdditionalFiles.TargetPath = TGF5b3V0L01haW5MYXlvdXQucmF6b3I=
+build_metadata.AdditionalFiles.CssScope = b-ebzq6bspwo

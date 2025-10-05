@@ -1,0 +1,88 @@
+@page "/NewQuestion"
+@using System.Net
+@using Blazored.LocalStorage
+@using Questions.Blazor.Services
+@using Questions.Blazor.ViewModels
+
+@inject IAdminsService AdminsService
+@inject ILocalStorageService LocalStorage
+
+<h3>Új kérdés létrehozása</h3>
+
+@if (responseCode == 200)
+{
+    <p class="alert alert-success">
+        @responseMessage
+    </p>
+}
+else if (responseCode == 400)
+{
+    <p class="alert alert-danger">
+        @responseMessage
+    </p>
+}
+
+<EditForm Model="@questionModel" OnValidSubmit="HandleValidSubmit">
+    <DataAnnotationsValidator />
+    <ValidationSummary />
+    
+    <div class="mb-3">
+        <label for="questionText" class="form-label">Kérdés szövege</label>
+        <InputText id="questionText" class="form-control" @bind-Value="questionModel.Question" />
+    </div>
+
+    <div class="mb-3">
+        <label for="startDate" class="form-label">Kezdő dátum</label>
+        <input type="datetime-local" id="startDate" class="form-control" @bind="questionModel.StartsAt" />
+    </div>
+
+    <div class="mb-3">
+        <label for="endDate" class="form-label">Befejező dátum</label>
+        <input type="datetime-local" id="endDate" class="form-control" @bind="questionModel.EndsAt" />
+    </div>
+
+    <div class="mb-3">
+        <label for="minAnswers" class="form-label">Minimum válaszok száma</label>
+        <InputNumber id="minAnswers" class="form-control" @bind-Value="questionModel.MinAnswers" />
+    </div>
+
+    <div class="mb-3">
+        <label for="maxAnswers" class="form-label">Maximum válaszok száma</label>
+        <InputNumber id="maxAnswers" class="form-control" @bind-Value="questionModel.MaxAnswers" />
+    </div>
+
+    <div class="mb-3">
+        <label for="answers" class="form-label">Válaszlehetőségek (egymás alá írva)</label>
+        <textarea id="answers" class="form-control" rows="5" @bind="rawAnswersText"></textarea>
+    </div>
+
+    <button type="submit" class="btn btn-primary">Mentés</button>
+</EditForm>
+
+@code {
+    private NewQuestionViewModel questionModel = new();
+    private string rawAnswersText = String.Empty;
+    private string responseMessage = String.Empty;
+    private int responseCode = 0;
+
+    private async Task HandleValidSubmit()
+    {
+        questionModel.Answers = rawAnswersText
+            .Split('\n', StringSplitOptions.RemoveEmptyEntries)
+            .Select(a => a.Trim())
+            .Where(a => !string.IsNullOrWhiteSpace(a))
+            .ToList();
+
+        var userId = await LocalStorage.GetItemAsync<string>("userId");
+        if (userId is null) return;
+        questionModel.UserId = userId;
+        var response = await AdminsService.CreateNewQuestion(questionModel);
+        responseMessage = string.IsNullOrWhiteSpace(response.message) ? "Ismeretlen hiba történt." : response.message;
+        responseCode = response.status;
+        if (responseCode == 200)
+        {
+            questionModel = new();
+            rawAnswersText = "";
+        }
+    }
+}
